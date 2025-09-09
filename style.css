@@ -1,0 +1,18 @@
+body{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  text-align:center;
+  font-family:sans-serif;
+  font-size: 21px;
+
+}
+*{
+     margin: 0;
+      padding: 0;
+      background-image: url('https://png.pngtree.com/thumb_back/fh260/background/20240401/pngtree-counting-math-learning-toy-on-table-image_15644694.jpg');
+      background-size: cover;   
+      background-repeat: no-repeat;
+      color: aliceblue;
+}
